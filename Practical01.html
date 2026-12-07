@@ -1,11 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Client Server Architecture</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client-Server Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f9;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            display: inline-block;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+            max-width: 500px;
+        }
+        .status-badge {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            color: white;
+            background-color: #28a745;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        .status-badge:hover {
+            background-color: #218838;
+        }
+    </style>
 </head>
 <body>
-    <h1>Client-Server Architecture</h1>
-    <p>A client sends a request to the server. </p>
-    <p>The server processes the request and sends a response. </p>
+    <div class="container">
+        <h1>Welcome to the Client–Server Demonstration</h1>
+        <p>This page is a static document. When you opened it, your browser (the client) made a request to retrieve this file.</p>
+        <img src="https://picsum.photos/200" alt="Random Placeholder Image" style="margin: 20px; border-radius: 5px;"><br>
+        <p>Hover over the button below to see a CSS-only visual state change:</p>
+        <span class="status-badge">Client Active</span>
+    </div>
 </body>
 </html>
